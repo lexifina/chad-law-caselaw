@@ -6,3 +6,7 @@ licensed CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/). Attribution: 
 summaries, headnotes and commentary removed, split one file per decision.
 
 Lexifina's own contributions (file layout, commit metadata): CC0 1.0.
+
+JURICAF (https://juricaf.org), database of the AHJUCAF: decisions of the Cour supreme du Tchad, pseudonymised by the
+source. Database licence: Open Database License (ODbL) 1.0, https://juricaf.org/static/licenceodbl ; attribution:
+JURICAF / AHJUCAF. The cour-supreme/ files derived from it are made available under the ODbL 1.0.
