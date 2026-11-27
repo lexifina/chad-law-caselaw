@@ -24,3 +24,7 @@ Pas repris : la Cour suprême et le Conseil constitutionnel du Tchad ne publient
   texte pseudonymisé par la source. Licence de la base : ODbL 1.0 (<https://juricaf.org/static/licenceodbl>) ;
   attribution : JURICAF / AHJUCAF. Les affaires protégées (famille et statut personnel, successions, mineurs,
   infractions sexuelles) sont exclues.
+
+## Revue juridique tchadienne (CEFOD)
+
+- `cour-d-appel-de-ndjamena/`, `cour-supreme/` et autres : décisions de juridictions tchadiennes publiées par la Revue juridique tchadienne du CEFOD (2002-2007), d’après les copies de l’Internet Archive (le site cefod.org ne répond plus). Texte de la décision seul ; mots-clés, résumés et commentaires de la revue omis ; affaires protégées exclues.
