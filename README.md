@@ -1,4 +1,4 @@
-# Tchad : décisions de justice (privé)
+# Tchad : décisions de justice
 
 Décisions de justice relatives au Tchad, une par fichier : `<juridiction>/<année>/<date>-<numéro>.md`. Un commit par
 décision, daté à midi (Africa/Ndjamena) du jour de la décision ; trailers `Decided`, `Court`, `Source`, `Source-status`.
